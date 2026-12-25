@@ -1,0 +1,9 @@
+{
+  "name":"helio-run",
+  "private":true,
+  "version":"11.2.0",
+  "type":"module",
+  "scripts":{"static":"node qa/impact-check.cjs && node qa/portrait-fit.cjs && node qa/moon-space.cjs && node qa/chrysalis-arms.cjs && node qa/night-check.cjs && node qa/eclipse-check.cjs","build":"node build.cjs","test":"node qa/check.cjs && node qa/balance.cjs && node qa/venture.cjs && node qa/stars.cjs && node qa/biomes.cjs && node qa/dragon-fight.cjs && node qa/drake-motion.cjs && node qa/sentinels.cjs && node qa/ascend.cjs && node qa/chrysalis-arms.cjs && node qa/flightdeck.cjs && node qa/moon-space.cjs && node qa/flight-stress.cjs && node qa/airspace.cjs && node qa/drive.cjs && node qa/rahu-motion.cjs && node qa/chrysalis-fit.cjs --taiyi && node qa/karst-fit.cjs","web":"node build.cjs && node qa/online.cjs","models":"node qa/export-astra.cjs && node qa/export-new.cjs && node qa/glb.cjs"},
+  "dependencies":{"three":"0.187.0"},
+  "devDependencies":{"esbuild":"0.28.2","playwright":"1.62.1","sharp":"0.34.5"}
+}

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#061525">
+<link rel="license" href="https://github.com/f16599969-coder/HelioRun/blob/main/LICENSE">
+<meta name="copyright" content="逐日 · 天外 | @f16599969-coder | 仅限非商业使用，商用请先联系作者取得授权。">
+<title>逐日 · 天外  |  HELIO RUN</title>
+<style>/*__STYLE__*/</style>
+<!--CREDITS-->
+</head>
+<body data-mode="boot">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="sound-on" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3ZM16 9q3 3 0 6M19 6q6 6 0 12"/></symbol>
+ <symbol id="sound-off" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3ZM16 9l6 6M22 9l-6 6"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></symbol>
+ <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></symbol>
+ <symbol id="pause-ico" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 5l7 7-7 7M13 5l7 7-7 7" stroke-width="2.4"/></symbol>
+ <symbol id="help-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9q.4-3.6 4.2-2.5C16 7.5 15.5 10 13.5 11.2 12 12.1 12 12 12 14.1M12 16.6v.35"/></symbol>
+ <symbol id="shield-ico" viewBox="0 0 24 24"><path d="M12 2 21 6V12Q19 19 12 22 5 19 3 12V6Z"/></symbol>
+ <symbol id="wing" viewBox="0 0 56 32"><path d="M0 1h16l12 21L40 1h16L29 31h-2ZM20 1h16l-8 15Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+</svg>
+<canvas id="c" aria-label="逐日，三维飞行竞速游戏"></canvas>
+<div id="veil"></div>
+<div id="skyStatus" role="status" hidden><span id="skyWait"></span><button id="skyRetry" hidden>重试</button></div>
+<div id="boot"><svg class="i"><use href="#wing"/></svg><b>HELIO RUN</b><div class="line"></div><span id="loading">正在准备航线</span></div>
+<main id="menu">
+ <div class="hero">
+  <div class="edition">天 外　<span>／</span>　BEYOND THE SUN</div><div class="word">
+   <h1 aria-label="逐日">
+    <svg viewBox="0 0 346 133" role="img" aria-label="逐日">
+     <g transform="translate(29 4) skewX(-13)" fill="currentColor">
+       <path d="M0 1H27L42 25H15ZM-1 39H39V91L54 102H157L149 122H44L25 109 0 125V101L16 90V59H-1Z"/>
+       <path d="M47 2H159L151 19H99L95 24 84 32 46 43V28L69 19H47Z"/>
+       <path d="M85 24H108L121 44V82L111 96H77L86 82H97L100 76V46Z"/>
+       <path d="M89 31 99 45 78 57 46 69V53L72 43ZM99 53V71L74 86 46 96V79L70 70Z"/>
+       <path d="M134 26H159L137 54 158 93H133L113 53Z"/>
+       <path fill-rule="evenodd" d="M177 2H305L313 10V110L302 122H169V10ZM197 23V51H287V23ZM197 71V101H287V71Z"/>
+     </g>
+    </svg>
+   </h1>
+   <div class="word-sub"><i></i><span>HELIO RUN</span><i></i></div>
+  </div>
+  <div id="fleet" role="group" aria-label="选择飞船">
+   <button type="button" data-ship="0" aria-pressed="false" title="选择游隼 (1)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#f8eddf" d="M30 1 37 14 43 13 57 26 56 30 43 28 40 32H34L30 29 26 32H20L17 28 4 30 3 26 17 13 23 14Z"/><path fill="#ff5038" d="m26 13-2 15-5-3 2-12ZM34 13l2 15 5-3-2-12ZM7 25l11-10-2 9ZM53 25 42 15l2 9Z"/><path fill="#122437" d="M30 6 33 19 30 24 27 19Z"/><path stroke="#78eeff" stroke-width="2" d="M20 34h6m8 0h6"/></svg>
+    <span>游隼</span><small>F–07</small>
+   </button>
+   <button type="button" data-ship="1" aria-pressed="true" title="选择星鸾 (2)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#80fff0" d="M30 0 36 17 47 10 43 18 60 32 36 24 30 34 24 24 0 32 17 18 13 10 24 17Z"/><path fill="#c2a6ff" d="m26 9-3 14L1 32l10-8-4 11 12-6 3 4 6-6ZM34 9l3 14 22 9-10-8 4 11-12-6-3 4-6-6Z"/><path fill="#ffbe57" d="m30 9 5 14-5 10-5-10Z"/><path fill="#4d1da3" d="m30 13 3 10-3 5-3-5Z"/><path stroke="#ff5bd1" stroke-width="2" d="M17 32l7-8m19 8-7-8"/></svg>
+    <span>星鸾</span><small>X–12</small>
+   </button>
+   <button type="button" data-ship="2" aria-pressed="false" title="选择烛龙 (3)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#ccceda" d="M30 0 37 14 43 8 46 17 60 29 44 28 39 34 30 32 21 34 16 28 0 29 14 17 17 8 23 14Z"/><path fill="#f84621" d="M30 4 32 15 42 24 33 23 30 32 27 23 18 24 28 15ZM3 28 18 12 14 24ZM57 28 42 12 46 24Z"/><path fill="#22182a" d="M30 10 34 20 30 27 26 20Z"/><g fill="#fd993e" stroke="#651416" stroke-width="2"><circle cx="19" cy="29" r="5"/><circle cx="41" cy="29" r="5"/></g></svg>
+    <span>烛龙</span><small>R–27</small>
+   </button>
+   <button type="button" data-ship="3" aria-pressed="false" title="选择玉衡 (4)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#baffd6" d="M30 0 36 16 43 19Q58 14 50 1Q69 19 45 27L33 22 30 36 27 22 15 27Q-9 19 10 1Q2 14 17 19L24 16Z"/><circle cx="30" cy="22" r="11" fill="none" stroke="#ffdf90" stroke-width="2"/><path fill="#26e5a1" d="M30 8 35 20 30 31 25 20Z"/><path fill="#ffdd8e" d="m8 9 2 4 4 2-4 1-2 5-1-5-4-1 4-2Zm44 0 2 4 4 2-4 1-2 5-1-5-4-1 4-2Z"/></svg>
+    <span>玉衡</span><small>Y–09</small>
+   </button>
+   <button type="button" data-ship="4" aria-pressed="false" title="选择惊蛰 (5)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#eff8ff" d="M30 0 36 16 44 20 51 12 59 34 47 26 37 24 30 33 23 24 13 26 1 34 9 12 16 20 24 16Z"/><path fill="#3087fe" d="m30 8 4 12-4 9-4-9ZM23 20 7 14 18 24ZM37 20l16-6-11 10Z"/><g stroke="#5eeaff" stroke-width="2.3" fill="#132852"><circle cx="10" cy="21" r="6"/><circle cx="50" cy="21" r="6"/></g></svg>
+    <span>惊蛰</span><small>B–31</small>
+   </button>
+   <button type="button" data-ship="5" aria-pressed="false" title="选择玄武 (6)">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#c5ced7" d="M28 3H32L39 13H45L60 23 57 28 42 27 38 32H22L18 27 3 28 0 23 15 13H21Z"/><path fill="#4d5671" d="M11 4H19L23 26 20 33H10ZM49 4H41L37 26 40 33H50ZM30 7 35 20 30 27 25 20Z"/><path fill="#ffb736" d="M12 8H20L22 16H11ZM48 8H40L38 16H49ZM14 0H17V7H14ZM46 0H43V7H46Z"/><path stroke="#ff7821" stroke-width="3" d="M12 31h7m22 0h7m-14 0h-8"/></svg>
+    <span>玄武</span><small>V–46</small>
+   </button>
+   <button type="button" data-ship="6" aria-pressed="false" title="选择金乌 (7) · 超进化极速推进">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#ffe1a3" d="M30 0 36 15 45 5 43 14 58 9 46 20 60 20 44 26 53 32 34 26 30 34 26 26 7 32 16 26 0 20 14 20 2 9 17 14 15 5 24 15Z"/><path fill="#ea6729" d="M30 6 37 21 52 15 35 26 30 34 25 26 8 15 23 21Z"/><circle cx="30" cy="22" r="11" stroke="#ffbc45" stroke-width="2" fill="#4f221e"/><path fill="#fff0ac" d="m30 13 2 6 6 3-6 2-2 6-2-6-6-2 6-3Z"/></svg>
+    <span>金乌</span><small>S–99</small><i>超进化</i><b>756 <em>km/h</em></b>
+   </button>
+   <button type="button" data-ship="7" aria-pressed="false" title="流萤 (8) · 双目标追踪">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#d5a6ff" d="M26 16Q-1 -9 1 6Q3 14 24 19Q0 20 7 29Q10 33 26 22L30 35L34 22Q50 33 53 29Q60 20 36 19Q57 14 59 6Q61 -9 34 16L30 1Z"/><path fill="#fff3ff" d="m30 1 4 16-4 18-4-18Z"/><path stroke="#7839cf" fill="none" d="M3 5 24 17M57 5 36 17M9 27 24 21M51 27 36 21"/></svg>
+    <span>流萤</span><small>L–57</small><i>蜂群</i>
+   </button>
+   <button type="button" data-ship="8" aria-pressed="false" title="归墟 (9) · 引力核心">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#fff0d8" d="M12 1 23 14 19 26 13 35 3 29 2 19ZM48 1 37 14 41 26 47 35 57 29 58 19Z"/><path fill="#38ffe4" d="M12 5 12 27 5 25ZM48 5 48 27 55 25Z"/><circle cx="30" cy="19" r="10" fill="#082333" stroke="#60ffe3" stroke-width="3"/><ellipse cx="30" cy="19" rx="17" ry="4" fill="none" stroke="#e5fffc" transform="rotate(-23 30 19)"/></svg>
+    <span>归墟</span><small>N–00</small><i>引力</i>
+   </button>
+   <button type="button" data-ship="9" aria-pressed="false" title="太一 (0) · 极限推进 · 主炮最高增伤 24%">
+    <svg viewBox="0 0 60 36" aria-hidden="true"><path d="M30 0 35 17 40 11 59 30 44 24 52 35 34 28 30 34 26 28 8 35 16 24 1 30 20 11 25 17Z" fill="#fff4d5"/><path d="M29 14 12 30 23 25 21 32 30 28 39 32 37 25 48 30 31 14" fill="#2986eb"/><path d="M30 4 28 14 30 20 32 14Z" fill="#0d497c"/><circle cx="30" cy="23" r="7" fill="#103267" stroke="#ffe2a2" stroke-width="2"/><path d="M30 17 31 22 36 23 31 24 30 29 29 24 24 23 29 22" fill="#a6faff"/></svg>
+    <span>太一</span><small>Ω–01</small><i>极限推进</i><b>785 <em>km/h</em></b>
+   </button>
+   <button type="button" data-ship="10" aria-pressed="false" title="无极 (−) · 引力推进 · E 奇点囚笼">
+    <svg viewBox="0 0 64 36" aria-hidden="true">
+      <path d="M32 18C20 0 2 1 2 18S20 36 32 18 62 1 62 18 44 36 32 18Z" fill="none" stroke="#ffb238" stroke-width="4"/>
+      <path d="M32 18C19 1 4 4 4 18S19 35 32 18 60 4 60 18 45 35 32 18Z" fill="none" stroke="#fff2bf" stroke-width="1.7"/>
+      <g stroke="#ffda83" stroke-width="1.6" fill="#170d0f"><circle cx="15" cy="18" r="5"/><circle cx="49" cy="18" r="5"/><path d="M7 21l16-6m18 0 16 6"/></g>
+    </svg><span>无极</span><small>∞–11</small><i>引力</i><b>806 <em>km/h</em></b>
+   </button>
+  </div>
+  <div id="fleetReadout"><b></b><span></span><em></em></div>
+  <div class="actions">
+   <button class="go" id="start"><span>开始挑战</span><svg class="i"><use href="#arrow"/></svg></button>
+   <button class="alt" id="free">自由飞行</button>
+  </div>
+  <div class="challenge-links"><button id="duel" aria-label="直接挑战天穹裁决者"><svg class="i" viewBox="0 0 24 24"><path d="M4 5l5 2 9 9-2 2-9-9zM13 19l6-6m-2 4 4 4M20 5l-5 2-2 2 2 2 2-2zM9 13l-3 3 2 2 3-3m0 4-6-6m2 4-4 4"/></svg><span>裁决者</span><b>06</b></button><button id="drake" aria-label="直接挑战第九关衔日龙"><svg class="i"><use href="#dragonSymbol"/></svg><span>衔日龙</span><b>09</b></button><button id="beyond"><svg class="i"><use href="#wing"/></svg>选关<b>01–15</b></button><button id="special" aria-label="特殊关卡 永夜蝶渊"><svg viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M15 12C9 13 5 11 2 2c5 1 10 2 13 10Zm2 0C23 13 27 11 30 2c-5 1-10 2-13 10Zm-2 2q-8-3-9 6l5 1Zm2 0q8-3 9 6l-5 1Z" fill="currentColor"/><path d="m13 4 3 5 3-5m-3 5v12" stroke="currentColor" stroke-width="1.8"/></svg><span>特殊关</span><b>SP</b></button></div>
+  <div id="record"><span>个人最佳</span><b id="best"></b></div>
+ </div>
+ <footer>
+  <div class="keys desktop"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>操纵</span></div><div><kbd>空格</kbd>上升</div><div><svg class="i"><use href="#mouse"/></svg><span id="weaponKey">霜弦贯射</span></div><div><kbd>SHIFT</kbd><span>MAX</span></div><div><kbd>Q</kbd><span id="novaKey">霜弦天落</span></div></div>
+  <button id="openBay"><svg class="i"><use href="#wing"/></svg>飞船机库</button>
+  <button id="how"><svg class="i"><use href="#help-ico"/></svg>飞行指南</button>
+ </footer>
+ <a id="licensing" href="https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md" target="_blank" rel="noopener noreferrer" aria-label="仅限非商业使用，联系作者咨询商用授权">仅限非商业使用　<span>商用联系作者 ↗</span></a>
+</main>
+<section id="bay">
+ <div class="bayHead"><div class="edition">F–07　/　PEREGRINE</div><h2>逐日号 · 游隼</h2><p id="arsenal"></p><button id="swapBay">⇄　切换飞船</button><button id="detailBay" aria-label="局部特写，依次切换座舱、机翼、引擎和全景">局部特写</button></div>
+ <div class="bayControl">
+  <p id="bayHint">拖动旋转机身　·　点击场景名切换光照</p>
+  <div><button id="lightScene" title="切换场景">01 日蚀峡湾</button><button id="rotate">自转</button><button id="magnify">近看</button><button id="thrustDemo">MAX</button><button id="closeBay">返回</button></div>
+ </div>
+</section>
+<section id="tour">
+  <div class="edition">十五境航线　<span>／</span>　FLIGHT MAP</div>
+  <div id="routeMode"><button id="cruiseMode">自由飞行</button><button id="missionMode">选关挑战</button><button id="nightMode" aria-pressed="false">特殊关</button></div>
+  <article id="nightBrief" hidden>
+   <div class="nightMeta"><i>SP 01</i><b><u></u><u></u><u></u><u></u> 非常困难</b></div>
+   <h2>永夜蝶渊</h2>
+   <p class="nightBoss"><strong>蚀星蝶皇</strong><span>6,000 HP</span><span>四重形态 · 45 招</span></p>
+   <div class="instars" role="group" aria-label="预览首领形态">
+     <button data-instar="0" aria-pressed="true"><i>Ⅰ</i>月蛹</button>
+     <button data-instar="1" aria-pressed="false"><i>Ⅱ</i>血翅</button>
+     <button data-instar="2" aria-pressed="false"><i>Ⅲ</i>镜身</button>
+     <button data-instar="3" aria-pressed="false"><i>Ⅳ</i>永夜</button>
+   </div>
+   <p id="nightAdvice" aria-live="polite"></p>
+   <div class="nightVessel">
+     <button id="prevHull" aria-label="上一架战机"><svg class="i"><use href="#arrow"/></svg></button>
+     <div><strong id="nightHull"></strong><span id="nightPower"></span></div>
+     <button id="nextHull" aria-label="下一架战机"><svg class="i"><use href="#arrow"/></svg></button>
+   </div>
+   <p id="nightMarks"></p>
+  </article>
+
+  <div class="destinations">
+    <button data-realm="0"><em>01</em> 日蚀峡湾 <small>晨光与冰川</small></button>
+    <button data-realm="1"><em>02</em> 绯樱天阙 <small>飞楼与花雨</small></button>
+    <button data-realm="2"><em>03</em> 雷雨霓都 <small>霓虹与风暴</small></button>
+    <button data-realm="3"><em>04</em> 熔日遗庭 <small>火山与日轮</small></button>
+    <button data-realm="4"><em>05</em> 苍穹星海 <small>行星与陨石带</small></button>
+    <button data-realm="5"><em>06</em> 日冕天穹 <small>星环与流火</small></button>
+    <button data-realm="6"><em>07</em> 极光鲸湾 <small>鲸群救援</small></button>
+    <button data-realm="7"><em>08</em> 流沙古国 <small>与日影竞速</small></button>
+    <button data-realm="8"><em>09</em> 星渊回响 <small>衔日龙</small></button>
+    <button data-realm="9"><em>10</em> 紫晶月谷 <small>裂星蝎</small></button>
+    <button data-realm="10"><em>11</em> 沉光之城 <small>潮汐水母</small></button>
+    <button data-realm="11"><em>12</em> 云上日庭 <small>烬羽凰</small></button>
+    <button data-realm="12"><em>13</em> 月汐森海 <small>光鳐合鸣</small></button>
+    <button data-realm="13"><em>14</em> 赤道星轨 <small>星舰护航</small></button>
+    <button data-realm="14"><em>15</em> 无相天门 <small>罗睺</small></button>
+  </div>
+  <div id="pace"><span>推进模式</span><button id="standard">标准</button><button class="active" id="maximum">MAX</button><button id="cycle" aria-pressed="false">单程</button></div>
+  <div id="routeDetail"><div id="tipline"></div><div id="goals" hidden></div></div>
+  <div class="actions"><button class="go" id="depart"><span id="launchText">起飞</span> <svg class="i"><use href="#arrow"/></svg></button><button class="alt" id="back">返回</button></div>
+</section>
+<div id="instruments">
+ <div id="threat"><span>蚀星核心</span><div><i></i></div><b>100%</b></div>
+ <div id="tag"></div>
+ <div id="focus"></div>
+ <div id="task"></div><div id="waymark" hidden></div><div id="missionBar" hidden><i></i></div>
+ <section class="topLeft">
+   <div class="scorebar"><i></i><b id="points">000000</b><span id="combo"></span></div>
+   <div class="counter"><svg class="i"><use href="#shield-ico"/></svg><div id="life"><i></i><i></i><i></i><i></i></div><span id="gates">00 / 36</span></div>
+ </section>
+ <div id="distance"><div><span id="sector"></span><b id="percent"></b></div><section><i></i></section></div>
+ <div class="dial left"><div><b id="speed">0</b> <em>KM/H</em></div><div id="battery"><i></i></div><small id="charge">推进能量</small></div>
+ <div class="dial right"><div><b id="height">00.0</b> <em>M</em></div><small>飞行高度</small></div>
+ <div id="aim"><i></i></div>
+ <div id="prompt"></div>
+</div>
+<button id="nova" type="button" title="日冕爆发 (Q)" aria-label="日冕爆发">
+ <span class="wheel">
+  <svg viewBox="0 0 64 64" width="52" height="52" fill="none" stroke="currentColor">
+   <g stroke-width="1.6"><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="20" stroke-dasharray="27 4.416" transform="rotate(6 32 32)"/></g>
+   <g fill="currentColor" stroke="none"><path id="plume" d="M32 2L36 18L32 24L28 18ZM32 62L28 46L32 40L36 46Z"/><use href="#plume" transform="rotate(45 32 32)"/><use href="#plume" transform="rotate(90 32 32)"/><use href="#plume" transform="rotate(135 32 32)"/><circle cx="32" cy="32" r="5.5"/></g>
+  </svg>
+  <svg id="bowSymbol" viewBox="0 0 64 64" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+   <path d="M4 18Q11 37 24 29L32 22 40 29Q53 37 60 18L48 30 32 51 16 30Z"/>
+   <path d="M32 55V9m-6 10 6-12 6 12-6-3zm-18 1 10 5-5-11 11 11M50 20l-10 5 5-11-11 11M27 55l5-8 5 8"/>
+  </svg>
+  <svg id="dragonSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round"><path d="M32 5Q30 16 17 23L19 12Q6 28 14 39L22 36 15 48 28 44 32 57 36 44 49 48 42 36 50 39Q58 28 45 12L47 23Q34 16 32 5ZM21 26 29 31 28 36ZM43 26 35 31 36 36Z"/></svg>
+  <svg id="swarmSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M31 32Q1 22 5 9Q22 9 31 32ZM31 33Q4 33 9 49Q23 51 31 33ZM33 32Q63 22 59 9Q42 9 33 32ZM33 33Q60 33 55 49Q41 51 33 33Z"/><path d="M32 13V56M28 23L32 17L36 23"/></svg>
+  <svg id="taiyiSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="19" stroke-dasharray="10 3.265"/><circle cx="32" cy="32" r="12"/><path d="M32 2 38 28 56 32 37 36 32 62 27 36 8 32 26 28Z" fill="currentColor" stroke="none"/><path d="M11 11 20 20M11 53 20 44M44 44 53 53M44 20 53 11"/></svg>
+  <svg id="eventSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="32" cy="32" r="17"/><circle cx="32" cy="32" r="12" stroke-dasharray="31 7"/><ellipse cx="32" cy="32" rx="31" ry="7" transform="rotate(-31 32 32)"/></svg>
+  <svg id="boltSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M38 3 11 36H27L24 60 52 26H36Z"/><path d="M27 10A23 23 0 0 0 16 51M40 54A23 23 0 0 0 48 14"/></svg>
+  <svg id="railSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M29 16V5L15 23H9L4 35H12L20 23M35 16V5L49 23H55L60 35H52L44 23M22 43 32 56 42 43"/><circle cx="32" cy="30" r="13"/><circle cx="32" cy="30" r="6"/></svg>
+  <svg id="solarSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="29" r="14"/><path d="M32 3 35 23 41 29 34 35 32 58 30 35 23 29 29 23Z"/><path d="M22 20 5 15 16 29 4 27 19 41 11 42 26 50M42 20 59 15 48 29 60 27 45 41 53 42 38 50"/></svg>
+  <svg id="jadeSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 4 37 18 32 45 27 18ZM32 42V58M22 39 32 42 42 39M7 11 18 20 24 43 12 26ZM57 11 46 20 40 43 52 26ZM9 40 21 37M55 40 43 37"/><circle cx="32" cy="32" r="24" stroke-width="1" stroke-dasharray="11 5"/></svg>
+  <svg id="wujiSymbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="25" stroke-dasharray="22.33 4"/><path d="M32 32C20 16 10 18 10 32s10 16 22 0 22-14 22 0-10 16-22 0ZM32 5v17m0 20v17" stroke-width="3"/><path d="m19 26 2 5 4 1-4 1-2 5-2-5-4-1 4-1Zm26 0 2 5 4 1-4 1-2 5-2-5-4-1 4-1Z" fill="currentColor"/></svg>
+  <b>Q</b>
+ </span>
+ <small id="novaCaption">日冕爆发</small>
+</button>
+<button id="rift" type="button" hidden title="奇点囚笼 (E)" aria-label="奇点囚笼，独立空间技能">
+ <span class="wheel">
+  <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.1">
+   <circle cx="30" cy="30" r="23" stroke-dasharray="31 5" opacity=".66"/>
+   <circle cx="30" cy="30" r="14" fill="#0b0c15"/>
+   <ellipse cx="30" cy="30" rx="26" ry="5" transform="rotate(-22 30 30)"/>
+   <path d="M21 18Q32 8 41 20M40 41Q29 51 19 40" stroke-width="3"/>
+  </svg><b>E</b>
+ </span>
+ <small id="riftCaption">奇点囚笼</small>
+</button>
+<div id="nightCredits" hidden>
+ <span>星云影像经调色与投影　<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span>
+ <a href="https://esahubble.org/images/potw2508a/" target="_blank" rel="noopener">ESA/Hubble &amp; NASA, R. Sankrit</a>
+ <a href="https://esahubble.org/images/heic0910h/" target="_blank" rel="noopener">NASA, ESA and the Hubble SM4 ERO Team</a>
+</div>
+<div id="feedback"></div>
+<div id="count"></div>
+<div id="flightHelp" class="desktop"><kbd>空格</kbd>上升　<kbd>S</kbd>下降　<kbd>A</kbd><kbd>D</kbd>左右　<kbd>SHIFT</kbd>极速　<kbd>Q</kbd>爆发</div>
+<div id="touch"><button id="fire">开火</button><div id="pad"><i></i></div><button id="thruster"><svg class="i"><use href="#arrow"/></svg><span id="accelerate">加速</span></button></div>
+<nav>
+ <label id="displayMode" title="画质设置"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M7 21h10m-5-3v3"/></svg><span id="resName">4K</span><span class="drop">⌄</span><select id="quality" aria-label="渲染分辨率"><option value="uhd">4K · 超清</option><option value="qhd">1440p · 精细</option><option value="hd">1080p · 流畅</option><option value="auto">自动调节</option></select><small id="pixelSize"></small></label>
+ <button aria-label="声音" title="声音 (M)" id="audio"><svg class="i"><use href="#sound-on"/></svg></button>
+ <button aria-label="全屏" title="全屏 (F)" id="full"><svg class="i"><use href="#expand"/></svg></button>
+ <button aria-label="暂停" title="暂停 (Esc)" id="pause"><svg class="i"><use href="#pause-ico"/></svg></button>
+</nav>
+<aside id="overlay">
+ <div class="panel">
+  <div class="section"><svg class="i"><use href="#wing"/></svg><span id="category"></span></div>
+  <h2 id="headline"></h2>
+  <p id="reason"></p>
+  <div id="guide">
+   <div><span>航线</span><p>主屏拖动看机身，数字 1–9、0、减号或方向键换机。鲸湾贴水挂索再拉升，沙海借风追日。</p></div>
+   <div><span>破浪</span><p>沿绿道低飞后拉升至 11 米跃浪。集 4 枚光晶后松开强吸点灯，再穿过花心与白鹤同飞。</p></div>
+   <div><span>救援</span><p>霓都救下僚机，飞入列车光束加速接管。避开熔潮，或从蓝色冷却口穿过。</p></div>
+   <div><span>空战</span><p>点弱点锁定，越快主炮越强。首形态手动加速，之后自动极速，仍可点按加速反击。</p></div>
+   <div><span>守卫</span><p>蝎与水母撤退时按住加速追击。夺取凰羽可削弱凤凰重生。</p></div>
+   <div><span>天门</span><p>伴飞光鳐，加速合鸣。护航时避电弧、射猎隼。终战先破双掌，再夺金印破盾，冲刺反击黑日。</p></div>
+   <div><span>操作</span><p class="desktop">空格或 W 上升，S 下降，A / D 转向。左键或 J 开火，Q 大招，无极 E 囚笼，Shift 极速，Esc 暂停，H 隐藏仪表。</p><p class="mobile">左侧拖动转向，右侧按住开火或加速。持续加速进入 MAX。点 Q 放大招，无极点 E 开启囚笼。</p></div>
+  </div>
+  <div id="report">
+    <div id="rank"></div><div id="finalPoints"></div>
+    <div id="honors" hidden></div>
+    <div class="stats"><div>穿环<b id="passed"></b></div><div>掠浪距离<b id="precise"></b></div><div>拾取光晶<b id="chain"></b></div><div>救援<b id="rescued"></b></div><div>击碎<b id="broken"></b></div><div>用时<b id="seconds"></b></div></div>
+  </div>
+  <div class="actions"><button class="go" id="primary"></button><button class="alt" id="secondary">返回主界面</button></div>
+ </div>
+</aside>
+<script>/*__GAME__*/</script>
+</body></html>

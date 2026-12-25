@@ -1,0 +1,35 @@
+/* Keep the lower right corner free for the hosting provider's links. */
+@media(max-aspect-ratio:1/1){
+ #task,#prompt{bottom:auto;top:calc(var(--top) + 145px);transform:translateX(-50%)}
+ #prompt{background:#08192ac9;padding:6px 15px;border-radius:4px}
+ [data-duel=yes] #prompt{display:none}
+ #tag{top:calc(var(--top) + 109px)}
+ #feedback{top:max(34%,calc(var(--top) + 193px))}
+ footer{bottom:max(58px,6vh)}
+ .hero{bottom:max(94px,11.4vh)}
+ #tour{bottom:max(61px,6.5vh)}
+ #pad,#thruster,#fire{bottom:max(59px,8.5%)}
+ .dial{bottom:max(160px,calc(8% + 99px))}
+ #nova{bottom:max(150px,calc(8% + 93px))}
+}
+@media(orientation:landscape){
+ .dial.right{bottom:max(60px,5.5vh)}
+ .bayControl{bottom:max(60px,6vh)}
+}
+@media(orientation:landscape) and (pointer:coarse){
+ #thruster{bottom:max(60px,8%)}
+ #fire{bottom:max(39px,9%)}
+ .dial.right{bottom:max(150px,calc(8% + 99px))}
+ #nova{bottom:max(121px,calc(8% + 91px))}
+}
+@media(orientation:landscape) and (pointer:coarse) and (max-height:550px){
+ .dial.right{bottom:134px}
+ #nova{bottom:110px}
+ #pad{bottom:8%}
+}
+@media(orientation:landscape) and (max-width:700px){
+ #task{padding:6px 10px;letter-spacing:0;font-size:11px}
+}
+@media (pointer:coarse) and (max-aspect-ratio:1/1) and (max-height:754px){
+ #nova{bottom:max(59px,8.5%)}
+}

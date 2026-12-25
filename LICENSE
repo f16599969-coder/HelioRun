@@ -1,0 +1,50 @@
+逐日 · 天外  |  HELIO RUN
+非商业使用许可  /  Non-Commercial License
+
+原作权利人及商用联系账号  @f16599969-coder
+https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md
+
+一、适用范围
+
+本许可适用于作者有权许可的《逐日 · 天外》游戏整体、原创代码和原创素材。
+第三方组件及素材仍按各自的许可或公有领域状态使用。本许可不限制第三方
+另行授予的权利。具体来源与署名见《美术与参考.md》《音效采样与混音.md》
+及 docs/THREE-LICENSE.txt。
+
+二、非商业使用
+
+你可以出于非商业目的免费游玩、学习、复制、修改和分享本项目。分享原版或
+修改版时，请保留作者署名、原仓库链接、本许可及适用的第三方声明。修改版
+请注明改动。作者未明确授予的权利予以保留。
+
+三、商业用途须事先取得书面授权
+
+未经作者事先书面许可，不得将本项目或其中受本许可约束的部分用于商业目的。
+商业用途包括但不限于收费发行、广告或内购变现、付费平台集成、商业推广以及
+在商业产品或有偿服务中使用。修改、改名或重新打包不免除这一要求。
+
+请通过上方 GitHub 链接联系作者，说明用途、使用范围和发行平台。提交申请
+本身不代表已获授权。公开讨论中请勿填写私人联系方式或商业机密。
+
+原仓库  https://github.com/f16599969-coder/HelioRun
+
+---
+
+This license covers the game as a whole and the original code and assets
+that the author is entitled to license. Third-party works retain their own
+licenses or public-domain status. This license does not limit rights
+granted separately by third parties. See the credits listed above.
+
+You may play, study, copy, modify and share the project free of charge for
+non-commercial purposes. Keep the author's attribution, repository link,
+this license and applicable third-party notices with all copies. Identify
+changes when sharing modified versions. All other rights are reserved.
+
+Commercial use requires prior written permission from the author. This
+includes selling the game, monetizing it with ads or in-app purchases,
+integrating it into paid platforms, using it for commercial promotion or
+including covered material in commercial products or paid services.
+Renaming, modifying or repackaging the project does not remove this condition.
+
+Contact @f16599969-coder using the link above. A request does not grant
+permission. Do not post confidential information in a public issue.

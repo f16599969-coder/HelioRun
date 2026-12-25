@@ -1,0 +1,7 @@
+ImageGen · built-in · transparent_background=true
+Use case: stylized-concept.
+Asset type: square transparent PNG texture for one luminous energy crystal pickup in an original premium 3D sci-fi flying game.
+Primary request: Design a singular, instantly readable in-game collectible, viewed straight on. A huge upright octahedral, pointed diamond-shaped faceted electric cyan crystal, caught in the center of one precision-machined tilted orbit of polished solar gold with a few raised segmented aerodynamic swept winglets on that orbit. Its crystalline heart holds a blazing white four-point star. Evoke a tiny futuristic fusion reactor. The crystal itself should occupy most of the sprite and be remarkably bright, thick and solid enough to read clearly even at 32 pixels. Sharp, bold silhouette.
+Materials: Spectacular polished 3D game prop with physically rendered ray-traced beveled gold metal, deep navy facet shadows, vibrant turquoise and ice-blue glass, inner caustics, hot rim lights. Clean, purposeful, contemporary sci-fi, no fantasy motifs. Extremely high local contrast.
+Composition: Square frame, object exactly centered and floating, diamond vertical, seen in front elevation. Entire object including every point within frame with five percent clear margin. Transparent background with genuine alpha. All gaps, including inside the tilted gold ellipse, must be transparent. Crisp clean cutout.
+Avoid: no surrounding particles, no ambient fog, no scene, no cast shadow, no floating symbols, no other objects, no border, no text, no watermarks.
