@@ -2,7 +2,7 @@
 
 **中文版**　·　[English edition](../en/)　·　[游戏介绍](../../README.md)　·　[在线试玩](https://f16599969-coder.github.io/HelioRun/)
 
-[![逐日 · 中文版片尾。点击下载 4K 宣传片](title.jpg)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-zh-CN.mp4)
+[![逐日 · 中文版片尾。点击下载 4K 宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/title-zh.webp)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-zh-CN.mp4)
 
 **[下载中文横屏版 MP4](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-zh-CN.mp4)**　·　3840 × 1608　·　60 fps　·　35 秒　·　345.5 MB
 

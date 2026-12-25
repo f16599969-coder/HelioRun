@@ -2,7 +2,7 @@
 
 **简体中文**　·　[English](README.en.md)　　[在线试玩](https://f16599969-coder.github.io/HelioRun/)　·　[下载离线版](https://github.com/f16599969-coder/HelioRun/releases/download/v11.2.0/HelioRun-v11.2.0-offline.zip)　·　[飞行手册](说明.md)
 
-[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击查看中文宣传片](docs/dragon-eclipse.jpg)](trailers/zh-CN/)
+[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击查看中文宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](trailers/zh-CN/)
 
 **35 秒横屏宣传片**　[中文版](trailers/zh-CN/)　·　[English trailer](trailers/en/)　·　[两版 4K 下载](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
 
@@ -13,6 +13,14 @@
 **v11.2.0**　11 架战机可直接选择　·　15 关主线与 45 颗星章　·　1 场独立的四形态特殊战
 
 ## 第一趟飞哪里
+
+<p align="center">
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · 绯樱天阙" title="02 · 绯樱天阙"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · 雷雨霓都" title="03 · 雷雨霓都"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · 熔日遗庭" title="04 · 熔日遗庭"></a>
+</p>
+
+点击上方画面，直接预览**绯樱天阙**、**雷雨霓都**或**熔日遗庭**。
 
 | 想怎么玩 | 从这里起飞 |
 | --- | --- |
@@ -25,7 +33,7 @@
 
 ## 同一架飞机，换一关就得换个飞法
 
-![极光鲸湾里，战机沿着鲸跃的方向接近浪带](docs/whale-bay.jpg)
+[![极光鲸湾里，战机沿着鲸跃的方向接近浪带](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/aurora.webp)](https://f16599969-coder.github.io/HelioRun/?stage=7)
 
 - **抢时间**　[流沙古国](https://f16599969-coder.github.io/HelioRun/?stage=8)的日影一直在身后。每穿过一条顺风带就能抢回 2.5 秒。是走直线，还是绕一下补推进能量，要看下一道风带的位置。
 - **打追击**　[紫晶月谷](https://f16599969-coder.github.io/HelioRun/?stage=10)的裂星蝎断钳后会逃跑。按住 Shift 追上去，接下来 2.85 秒主炮增伤 35%。留好大招，等心甲暴露再出手。
@@ -59,6 +67,14 @@
 
 ## 十一架战机怎么选
 
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=1"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/peregrine.webp" alt="游隼" title="游隼"><br><strong>游隼</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/taiyi.webp" alt="太一" title="太一"><br><strong>太一</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/wuji.webp" alt="无极" title="无极"><br><strong>无极</strong></a></td>
+</tr>
+</table>
+
 **第一次飞**可以试试游隼，它的双翼炮射击间隔只有 0.126 秒。**想把握首领的短暂破绽**，换太一，等弱点打开再让九柄光剑依次落下。**喜欢把速度换成火力**，试无极。它的极速约为 806 km/h，此时主炮最多增伤 30%。速度加成只算主炮，大招与反击各有自己的伤害。
 
 <details>
@@ -82,9 +98,21 @@
 
 </details>
 
-## 特殊关 · 永夜蝶渊
+## 首领挑战
 
-![游戏实机画面，包含无极的双奇点、极速姿态和蚀星蝶皇](docs/helio-run.jpg)
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=7&amp;stage=12"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/phoenix.webp" alt="12 · 烬羽凰" title="12 · 烬羽凰"><br><strong>12 · 烬羽凰</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10&amp;stage=15"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/rahu.webp" alt="15 · 罗睺" title="15 · 罗睺"><br><strong>15 · 罗睺</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11&amp;stage=16"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/empress.webp" alt="SP · 蚀星蝶皇" title="SP · 蚀星蝶皇"><br><strong>SP · 蚀星蝶皇</strong></a></td>
+</tr>
+</table>
+
+点选上方首领进入预览。想练走位就去云庭截羽，想练弱点瞄准就去天门破印，想练连续反击就直入蝶渊。
+
+### 特殊关 · 永夜蝶渊
+
+[![实机画面，驾驶无极迎战第四形态的蚀星蝶皇](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/sp01.webp)](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16)
 
 **蚀星蝶皇有 6,000 点生命、四个形态和 45 招。** 每次挑战都会打乱招式顺序。四个形态按钮用于预览，每次正式挑战都从月蛹开始。
 

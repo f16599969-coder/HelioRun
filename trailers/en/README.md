@@ -2,7 +2,7 @@
 
 **English edition**　·　[中文版](../zh-CN/)　·　[Game guide](../../README.en.md)　·　[Play online](https://f16599969-coder.github.io/HelioRun/)
 
-[![HELIO RUN end card. Download the English 4K trailer.](title.jpg)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)
+[![HELIO RUN end card. Download the English 4K trailer.](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/title-en.webp)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)
 
 **[Download the English MP4](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)**　·　3840 × 1608　·　60 fps　·　35 seconds　·　345.6 MB
 

@@ -2,7 +2,7 @@
 
 [简体中文](README.md)　·　**English**　　 [Play in your browser](https://f16599969-coder.github.io/HelioRun/)　·　[Offline game](https://github.com/f16599969-coder/HelioRun/releases/download/v11.2.0/HelioRun-v11.2.0-offline.zip)　·　[Flight manual in Chinese](说明.md)
 
-[![Taiyi closes in on the Sun Dragon in its Eclipse form. Open the English trailer.](docs/dragon-eclipse.jpg)](trailers/en/)
+[![Taiyi closes in on the Sun Dragon in its Eclipse form. Open the English trailer.](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](trailers/en/)
 
 **35-second cinematic trailer**　[English edition](trailers/en/)　·　[中文版](trailers/zh-CN/)　·　[Download both editions in 4K](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
 
@@ -13,6 +13,14 @@ In the first fjord, you skim the waves to build up a jump. Six stages later, the
 **v11.2.0**　11 ships available from the start · 15 campaign stages · 45 campaign stars · a separate four-phase special encounter
 
 ## Choose your first flight
+
+<p align="center">
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · Cherry Sky" title="02 · Cherry Sky"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · Neon Storm" title="03 · Neon Storm"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · Molten Ruins" title="04 · Molten Ruins"></a>
+</p>
+
+Select a scene above to preview **Cherry Sky**, **Neon Storm** or **Molten Ruins**.
 
 The current game interface is in Chinese. The button labels below match what you will see in the game.
 
@@ -27,7 +35,7 @@ Stage links open a preview. Choose **从本关挑战** on the Stage 09 card to k
 
 ## What changes from stage to stage
 
-![A whale breaches beneath the aurora as the player approaches its wake](docs/whale-bay.jpg)
+[![A whale breaches beneath the aurora as the player approaches its wake](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/aurora.webp)](https://f16599969-coder.github.io/HelioRun/?stage=7)
 
 - **Race the shadow.** In [Stage 08](https://f16599969-coder.github.io/HelioRun/?stage=8), a moving shadow is closing in. Every tailwind buys you 2.5 seconds and restores boost energy. Decide whether the next one is worth a detour.
 - **Chase down a wounded boss.** Break the first pincer in [Stage 10](https://f16599969-coder.github.io/HelioRun/?stage=10) and the scorpion flees. Hold Shift to close the gap. Catching it gives your primary weapon 35% more damage for 2.85 seconds.
@@ -61,6 +69,14 @@ Each stage awards one star for finishing and two more for optional objectives. *
 
 ## Pick a ship
 
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=1"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/peregrine.webp" alt="Peregrine" title="Peregrine"><br><strong>Peregrine</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/taiyi.webp" alt="Taiyi" title="Taiyi"><br><strong>Taiyi</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/wuji.webp" alt="Wuji" title="Wuji"><br><strong>Wuji</strong></a></td>
+</tr>
+</table>
+
 **Peregrine** fires every 0.126 seconds, giving you room to correct your aim. **Taiyi** sends eight swords ahead of a heavier ninth strike. Time it so the last sword lands while the target is exposed. **Wuji** reaches about 806 km/h and gains up to 30% primary weapon damage at speed. Ultimates and counters use their own damage rules.
 
 <details>
@@ -84,9 +100,21 @@ Open **飞船机库** to rotate the ship, inspect individual components and see 
 
 </details>
 
-## SP 01 · Eternal Night
+## Boss encounters
 
-![In-game views of Wuji’s twin singularities, its boost posture and the Eclipse Empress](docs/helio-run.jpg)
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=7&amp;stage=12"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/phoenix.webp" alt="12 · Phoenix" title="12 · Phoenix"><br><strong>12 · Phoenix</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10&amp;stage=15"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/rahu.webp" alt="15 · Rahu" title="15 · Rahu"><br><strong>15 · Rahu</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11&amp;stage=16"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/empress.webp" alt="SP · Empress" title="SP · Empress"><br><strong>SP · Empress</strong></a></td>
+</tr>
+</table>
+
+Choose a portrait to preview the encounter. Steal feathers to weaken the phoenix, break the seals guarding Rahu or face the Empress in four phases.
+
+### SP 01 · Eternal Night
+
+[![In-game screenshot of Wuji facing the Eclipse Empress in the fourth phase](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/sp01.webp)](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16)
 
 **The Eclipse Empress has 6,000 HP, four phases and 45 attacks.** The fight shuffles attack patterns on each run. The phase buttons are for previews. Every fresh attempt starts in the chrysalis.
 
