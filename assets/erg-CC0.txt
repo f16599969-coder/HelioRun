@@ -1,0 +1,10 @@
+Golden Sahara Wind-Rippled Sand Dunes (golden-sahara-wind-rippled-sand-dunes)
+License: CC0-1.0 Universal Public Domain (https://creativecommons.org/publicdomain/zero/1.0/)
+Free for commercial & personal use, no attribution required.
+Physical Size: 1.5m x 1.5m
+Recommended Displacement Height: 18 mm (0.018 m, midlevel 0.5)
+Resolution: 1K (1024x1024)
+Bit Depth: 8-bit PNG (BaseColor/NormalGL/Roughness/Metallic/AO/Opacity) + 16-bit PNG Height (Full 16-bit GL/DX Normal & 4K available live in LivePBR WebGPU Studio)
+Normal Map Convention: OpenGL (+Y, NormalGL — enable Flip Green Channel in UE5/DirectX)
+Material Page: https://livepbr.com/textures/golden-sahara-wind-rippled-sand-dunes/
+Powered by LivePBR (https://livepbr.com)
