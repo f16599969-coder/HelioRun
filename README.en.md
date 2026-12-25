@@ -4,7 +4,7 @@
 
 [![Taiyi closes in on the Sun Dragon in its Eclipse form. Open the English trailer.](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](trailers/en/)
 
-**35-second cinematic trailer**　[English edition](trailers/en/)　·　[中文版](trailers/zh-CN/)　·　[Download both editions in 4K](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
+**35-second cinematic trailer**　[English edition](trailers/en/)　·　[中文在线播放](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)　·　[Download both editions in 4K](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
 
 In the first fjord, you skim the waves to build up a jump. Six stages later, the same maneuver saves a whale. Drop low, listen for the tether to catch, then pull up hard to break the chain. Bank back into the spray and ride the whale’s wake out of the bay.
 
@@ -15,9 +15,9 @@ In the first fjord, you skim the waves to build up a jump. Six stages later, the
 ## Choose your first flight
 
 <p align="center">
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · Cherry Sky" title="02 · Cherry Sky"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · Neon Storm" title="03 · Neon Storm"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · Molten Ruins" title="04 · Molten Ruins"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · Cherry Sky" title="02 · Cherry Sky"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · Neon Storm" title="03 · Neon Storm"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · Molten Ruins" title="04 · Molten Ruins"></a>
 </p>
 
 Select a scene above to preview **Cherry Sky**, **Neon Storm** or **Molten Ruins**.

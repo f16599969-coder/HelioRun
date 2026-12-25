@@ -2,9 +2,9 @@
 
 **简体中文**　·　[English](README.en.md)　　[在线试玩](https://f16599969-coder.github.io/HelioRun/)　·　[下载离线版](https://github.com/f16599969-coder/HelioRun/releases/download/v11.2.0/HelioRun-v11.2.0-offline.zip)　·　[飞行手册](说明.md)
 
-[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击查看中文宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](trailers/zh-CN/)
+[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击播放中文宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)
 
-**35 秒横屏宣传片**　[中文版](trailers/zh-CN/)　·　[English trailer](trailers/en/)　·　[两版 4K 下载](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
+**35 秒横屏宣传片**　[中文在线播放](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)　·　[English trailer](trailers/en/)　·　[两版 4K 下载](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
 
 在日蚀峡湾，贴着浪尖飞得越稳，越容易蓄满下一次跃浪。到了极光鲸湾，同一个动作却能救下一头鲸。压低机头，等牵索扣紧，听到提示再猛地拉升。锁链断开的那一刻，你可以迎着鲸尾掀起的浪再冲一次。
 
@@ -15,9 +15,9 @@
 ## 第一趟飞哪里
 
 <p align="center">
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · 绯樱天阙" title="02 · 绯樱天阙"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · 雷雨霓都" title="03 · 雷雨霓都"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32.6%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · 熔日遗庭" title="04 · 熔日遗庭"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · 绯樱天阙" title="02 · 绯樱天阙"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · 雷雨霓都" title="03 · 雷雨霓都"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · 熔日遗庭" title="04 · 熔日遗庭"></a>
 </p>
 
 点击上方画面，直接预览**绯樱天阙**、**雷雨霓都**或**熔日遗庭**。
