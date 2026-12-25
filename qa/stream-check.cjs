@@ -12,11 +12,11 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright')
    const errors=[],downloads=[],targets=['pearl.png','prism.png']
    p.on('pageerror',e=>{errors.push(e.message.slice(0,220));console.log(errors.at(-1))})
    p.on('console',m=>{if(/INVALID_|shader error|WebGLProgram|Skipped scene|GL_ERROR|WebGL warning/i.test(m.text()))errors.push(m.text().slice(0,225))})
-   p.on('request',r=>{const name=new URL(r.url()).pathname.split('/').pop();if(name)downloads.push(name)})
+   p.on('request',r=>{const u=new URL(r.url()),name=u.pathname.split('/').pop();if(name&&/^https?:$/.test(u.protocol))downloads.push(name)})
    let resume
    const gate=new Promise(r=>resume=r)
    if(local)await p.route('**/*',async route=>{
-     if(targets.includes(new URL(route.request().url()).pathname.slice(1)))await gate
+     if(targets.includes(new URL(route.request().url()).pathname.split('/').pop()))await gate
      await route.continue()
    })
    await p.addInitScript(()=>{
@@ -39,13 +39,17 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright')
      assert.equal(await p.locator('#fleet [data-ship]').count(),11)
      assert.equal(await p.locator('[data-realm]').count(),15)
      assert.ok(await p.isVisible('#special'))
+     const license=p.locator('#licensing')
+     assert.ok(await license.isVisible())
+     assert.equal(await license.getAttribute('href'),'https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md')
+     assert.equal(await p.locator('#start').innerText().then(s=>s.replace(/\s/g,'')),'开始挑战')
      assert.equal(await p.evaluate(()=>window.qa),undefined)
      console.log('Home menu, 11 ships + 15 chapters + SP in',Date.now()-begin,'ms')
    }
    const waitUploads=(w,h,menu)=>p.waitForFunction(([w,h,menu])=>transfers.some(([x,y,m])=>x===w&&y===h&&(!menu||m==='menu')), [w,h,menu],{timeout:42000})
    const cached=()=>p.waitForFunction(async()=>{
      const c=await caches.open('helio-flight-v1')
-     const keys=(await c.keys()).map(k=>new URL(k.url).pathname.slice(1))
+     const keys=(await c.keys()).map(k=>new URL(k.url).pathname.split('/').pop())
      return keys.includes('pearl.png')&&keys.includes('prism.png')
    },null,{timeout:55000})
    const chart=async()=>{
@@ -75,6 +79,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright')
    }else{
      await waitUploads(1254,1254,true)
      await p.waitForTimeout(1440)
+     if(process.env.MENU_CAPTURE)await p.screenshot({path:process.env.MENU_CAPTURE,quality:94})
      await chart()
    }
    await cached()
