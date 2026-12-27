@@ -1,0 +1,37 @@
+逐日 · 天外 / HELIO RUN
+13.1.4 · 新增素材与制作说明 / New asset credits
+
+以下基础模型和录音由各自的发布者以 CC0 1.0 提供。
+The model and recordings listed below were released under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+20 · 白虎监兵与蚀日白虎 / White Tiger and Eclipse Tiger
+Mint · Walking Tiger
+https://mint.gg/free-3d-models/walking-tiger
+保留基础网格与纹理，重新制作骨架、动作、眼睛、毛发、星链与日冕。
+Adapted geometry and textures, new rig, motion, eyes, fur, chains and corona.
+
+关卡配乐 / Flight music
+循环剪辑，立体声 44.1 kHz。Edited for loops and mixed at 44.1 kHz stereo.
+
+01 · Arrival — vitalezzz
+https://opengameart.org/content/arrival-1
+
+02 · Bamboo Blitz — Tsorthan Grove
+https://opengameart.org/content/bamboo-blitz
+
+03 · Electric City, Part 2 — Tsorthan Grove
+https://opengameart.org/content/electric-city
+
+04 · The Fire Dragon — Umplix
+https://opengameart.org/content/the-fire-dragon
+
+05 + 06 · Gravity Turn, Calm and Action — vitalezzz
+https://opengameart.org/content/gravity-turn
+
+SP 01 · 永恒梦魇 / Eternal Nightmare
+Cosmic Priest — Centurion_of_war
+https://opengameart.org/content/cosmic-priest
+
+游戏使用条款 / Game license
+https://github.com/f16599969-coder/HelioRun/blob/main/LICENSE
