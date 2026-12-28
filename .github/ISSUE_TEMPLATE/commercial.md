@@ -1,19 +1,20 @@
 ---
-name: 商业授权咨询 / Commercial licensing
-about: 联系作者讨论游戏、代码或原创素材的商业授权
-title: "[商用授权] "
+name: 源码获取与商业授权 / Source and licensing
+about: 咨询最新版工程、商业发行、平台接入或定制开发。Request source code, licensing or a custom build.
+title: "[合作咨询 / Inquiry] "
 ---
 
-此处为公开讨论区。请勿填写私人联系方式、合同、报价或商业机密。请在取得作者书面授权后再开展商业使用。
+> 这里是公开讨论区。请勿填写邮箱、电话、报价、合同或商业机密。商业使用须事先取得作者书面授权。
+>
+> This issue is public. Omit contact details, quotes, contracts and confidential information. Commercial use requires prior written permission.
 
-### 使用内容
+### 希望咨询的内容 / What do you need?
 
-想使用整款游戏、某个场景、战机模型，还是部分代码？
+- [ ] 最新版完整源码 / Full source for the latest version
+- [ ] 商业授权 / Commercial license
+- [ ] 平台接入或定制开发 / Integration or custom development
 
-### 使用方式
+### 计划用途与平台 / Intended use and platform
 
-请简述项目、计划发布的平台、使用期限及是否涉及收费、广告或品牌推广。
-
-### 其他问题
-
-如有需要保密的细节，可先在此约定后续沟通方式。
+<!-- 简要说明项目用途、希望使用的内容和目标平台即可。 -->
+<!-- Briefly describe your use case, the parts you need and the target platform. -->

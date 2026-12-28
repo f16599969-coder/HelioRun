@@ -1,8 +1,8 @@
 # 逐日 · 35 秒横屏宣传片
 
-**中文版**　·　[English edition](../en/)　·　[游戏介绍](../../README.md)　·　[在线试玩](https://f16599969-coder.github.io/HelioRun/)
+**中文版**　·　[English edition](../en/)　·　[游戏介绍](../../README.md)　·　[在线试玩](https://f16599969-coder.github.io/HelioRun/?v=14.1.1)
 
-[![逐日 · 中文版片尾。点击在线播放中文宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/title-zh.webp)](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)
+[![逐日 · 中文版片尾。点击在线播放中文宣传片](../../docs/gallery/title-zh.webp)](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)
 
 **[在线播放](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)**　·　**[下载中文横屏版 MP4](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-zh-CN.mp4)**　·　3840 × 1608　·　60 fps　·　35 秒　·　345.5 MB
 
@@ -12,10 +12,10 @@
 
 | 片中时刻 | 回到游戏 |
 | --- | --- |
-| 00:00 · 龙瞳与日冕 | [第 9 关 · 衔日龙](https://f16599969-coder.github.io/HelioRun/?ship=10&stage=9) |
-| 00:13 · 鲸跃 | [第 7 关 · 极光鲸湾](https://f16599969-coder.github.io/HelioRun/?stage=7) |
-| 00:17 · 穿过云庭 | [第 12 关 · 烬羽凰](https://f16599969-coder.github.io/HelioRun/?stage=12) |
-| 00:23 · 无极与蝶皇 | [特殊关 · 永夜蝶渊](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16) |
+| 00:00 · 龙瞳与日冕 | [第 9 关 · 衔日龙](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=10&stage=9) |
+| 00:13 · 鲸跃 | [第 7 关 · 极光鲸湾](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=7) |
+| 00:17 · 穿过云庭 | [第 12 关 · 烬羽凰](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=12) |
+| 00:23 · 无极与蝶皇 | [特殊关 · 永夜蝶渊](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1) |
 
 ## 文件校验与署名
 

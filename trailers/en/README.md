@@ -1,8 +1,8 @@
 # HELIO RUN · Cinematic Trailer
 
-**English edition**　·　[中文版](../zh-CN/)　·　[Game guide](../../README.en.md)　·　[Play online](https://f16599969-coder.github.io/HelioRun/)
+**English edition**　·　[中文版](../zh-CN/)　·　[Game guide](../../README.en.md)　·　[Play online](https://f16599969-coder.github.io/HelioRun/?v=14.1.1)
 
-[![HELIO RUN end card. Download the English 4K trailer.](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/title-en.webp)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)
+[![HELIO RUN end card. Download the English 4K trailer.](../../docs/gallery/title-en.webp)](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)
 
 **[Download the English MP4](https://github.com/f16599969-coder/HelioRun/releases/download/trailer-35s/HelioRun-Trailer-4K60-en.mp4)**　·　3840 × 1608　·　60 fps　·　35 seconds　·　345.6 MB
 
@@ -12,10 +12,10 @@ The trailer uses the game's own models and environments with cinematic camera wo
 
 | Moment | Try it in the game |
 | --- | --- |
-| 00:00 · The dragon’s eye | [Stage 09 · Sun Dragon](https://f16599969-coder.github.io/HelioRun/?ship=10&stage=9) |
-| 00:13 · Whale breach | [Stage 07 · Aurora Bay](https://f16599969-coder.github.io/HelioRun/?stage=7) |
-| 00:17 · Flight through the arches | [Stage 12 · Phoenix](https://f16599969-coder.github.io/HelioRun/?stage=12) |
-| 00:23 · Wuji and the Empress | [SP 01 · Eternal Night](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16) |
+| 00:00 · The dragon’s eye | [Stage 09 · Sun Dragon](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=10&stage=9) |
+| 00:13 · Whale breach | [Stage 07 · Aurora Bay](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=7) |
+| 00:17 · Flight through the arches | [Stage 12 · Phoenix](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=12) |
+| 00:23 · Wuji and the Empress | [SP 01 · Eternal Night](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1) |
 
 ## File verification and credits
 

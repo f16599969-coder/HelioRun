@@ -1,49 +1,67 @@
 # 逐日 · 天外　Helio Run
 
-**简体中文**　·　[English](README.en.md)　　[在线试玩](https://f16599969-coder.github.io/HelioRun/)　·　[下载离线版](https://github.com/f16599969-coder/HelioRun/releases/download/v11.2.0/HelioRun-v11.2.0-offline.zip)　·　[飞行手册](说明.md)
+**简体中文**　·　[English](README.en.md)　　**[在线试玩 · v14.1.1](https://f16599969-coder.github.io/HelioRun/?v=14.1.1)**　·　[下载离线版](https://github.com/f16599969-coder/HelioRun/releases/download/v14.1.1/HelioRun-v14.1.1-offline.zip)　·　[飞行手册](说明.md)　·　[更新说明](https://github.com/f16599969-coder/HelioRun/releases/tag/v14.1.1)
 
-[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击播放中文宣传片](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/eclipse.webp)](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)
+> **[获取最新版源码 · 商业授权 · 定制合作](https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md)**
+>
+> 完整开发工程请通过 GitHub 联系作者。仓库公开的参考源码为 [v11.2.0](https://github.com/f16599969-coder/HelioRun/tree/v11.2.0)。仅限非商业使用。
+
+[![衔日龙进入日蚀形态，太一迎着龙心俯冲。点击播放中文宣传片](docs/gallery/eclipse.webp)](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)
 
 **35 秒横屏宣传片**　[中文在线播放](https://f16599969-coder.github.io/HelioRun/watch/zh-CN/)　·　[English trailer](trailers/en/)　·　[两版 4K 下载](https://github.com/f16599969-coder/HelioRun/releases/tag/trailer-35s)
 
 在日蚀峡湾，贴着浪尖飞得越稳，越容易蓄满下一次跃浪。到了极光鲸湾，同一个动作却能救下一头鲸。压低机头，等牵索扣紧，听到提示再猛地拉升。锁链断开的那一刻，你可以迎着鲸尾掀起的浪再冲一次。
 
-《逐日》是一款在浏览器里玩的 **3D 飞行射击游戏**。从海面到赤道星轨，整条航线长 **82.08 公里**。沿途有救援、竞速、护航和多阶段首领战，也可以关掉仪表，慢慢看沿途的风景。
+《逐日》是一款可以在浏览器里玩的 **3D 飞行射击游戏**。从日蚀峡湾出发，贴着浪尖起飞，穿过白虎镇守的天衡星阙，最后飞入万象归墟。整条航线长 **149.64 公里**，沿途有救援、竞速、护航和多阶段首领战，也可以隐藏仪表看风景。
 
-**v11.2.0**　11 架战机可直接选择　·　15 关主线与 45 颗星章　·　1 场独立的四形态特殊战
+**v14.1.1 · 星穹航段**　16 架战机　·　24 关主线与 72 颗星章　·　10 件可升级首领部件、8 件僚机组件和 6 枚猎杀芯片　·　独立特殊关 SP 01
+
+大厅点 **选关** 就能从 [21 绮云天池](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=21&ship=15) 开始救援。用霆梭在风暴眼下追猎 [22 霆狩隼](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=22&ship=15)，或换上曜莲，在 [24 万象归墟](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=24&ship=16) 接住太初烛照的反击。大厅默认播放「逐日 · 原版」。点右上角「音乐」或音符，也可以换成「星海巡航」或「霓虹航线」。
+
+[![从云帆、雷隼到珊瑚沉都和太初烛照的四个关卡](docs/gallery/firmament.webp)](docs/flight-21-24.md)
+
+修复云舟会放出金燕，自动射击下一队空盗。打掉珊瑚城里的发光水母，能清除附近敌弹并让敌群短暂停火。雷隼侧身压翼时向另一侧闪，烛照双掌收拢时先拦截再拉高。
+
+[新航段打法与首胜奖励](docs/flight-21-24.md)　·　[双槽搭配与十件首领部件的升级数值](docs/flight-16-20.md#战利品怎么用)
+
+第 16～24 关可以压住扳机扫过敌群，看到「松手重击」再齐射。夜海花庭跟着花开松手。横甩摇杆，或轻点一次 A 或 D，战机就会压翼侧闪。按住方向键可持续转向。高空按住加速再闪避，可以做螺旋机动。无极会收拢双环，从另一端折跃出来。擦着攻击闪过可以触发短暂慢动作。第 16、17、19 关完成航段时，击破 30 个敌人保底得传说回收箱。芯片可和首领部件一起装。
+
+[![无极绕开星链，瞄准白虎监兵](docs/gallery/white-tiger.webp)](docs/flight-16-20.md)
+
+[五关实机画面与打法](docs/flight-16-20.md)　·　[离线游玩与旧版构建](#离线游玩与本地构建)
 
 ## 第一趟飞哪里
 
 <p align="center">
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=2"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/cherry.webp" alt="02 · 绯樱天阙" title="02 · 绯樱天阙"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=3"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/neon.webp" alt="03 · 雷雨霓都" title="03 · 雷雨霓都"></a>
-<a href="https://f16599969-coder.github.io/HelioRun/?stage=4"><img width="32%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/lava.webp" alt="04 · 熔日遗庭" title="04 · 熔日遗庭"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;stage=2"><img width="32%" src="docs/gallery/cherry.webp" alt="02 · 绯樱天阙" title="02 · 绯樱天阙"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;stage=3"><img width="32%" src="docs/gallery/neon.webp" alt="03 · 雷雨霓都" title="03 · 雷雨霓都"></a>
+<a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;stage=4"><img width="32%" src="docs/gallery/lava.webp" alt="04 · 熔日遗庭" title="04 · 熔日遗庭"></a>
 </p>
 
 点击上方画面，直接预览**绯樱天阙**、**雷雨霓都**或**熔日遗庭**。
 
 | 想怎么玩 | 从这里起飞 |
 | --- | --- |
-| 完整体验 | 打开[主菜单](https://f16599969-coder.github.io/HelioRun/)，选「游隼」或「太一」，点「开始挑战」。只有完整跑完十五境，才能刷新全程最高分。 |
+| 完整体验 | 在主菜单选「游隼」或「太一」，点「开始挑战」。从第一关连续跑完二十四境才能刷新新版全程最高分。 |
 | 想看风景 | 选「自由飞行」，可选标准或 MAX、单程或循环。推进能量无限，按 H 隐藏仪表。 |
-| 想打宣传片里的龙 | [第 9 关 · 星渊回响](https://f16599969-coder.github.io/HelioRun/?ship=10&stage=9)。反弹暗星、折断双角，最后夺取日核攻击龙心。宣传片开场就是第三形态「日蚀」。 |
-| 想试一场高难度战斗 | [特殊关 · 永夜蝶渊](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16)。先用无极熟悉反击，再换喜欢的战机挑战无伤。 |
+| 想打宣传片里的龙 | [第 9 关 · 星渊回响](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=10&stage=9)。反弹暗星、折断双角，最后夺取日核攻击龙心。宣传片开场就是第三形态「日蚀」。 |
+| 想试一场高难度战斗 | 先用无极在「永夜蝶渊」熟悉反击，再试 [SP 01 · 永恒梦魇](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1&difficulty=nightmare)。 |
 
 选关链接先打开预览，确认起飞后才开始。主菜单里的「裁决者 06」和「衔日龙 09」可以单场练习。想打完衔日龙继续飞往月谷，在第 9 关预览页点「从本关挑战」。
 
 ## 同一架飞机，换一关就得换个飞法
 
-[![极光鲸湾里，战机沿着鲸跃的方向接近浪带](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/aurora.webp)](https://f16599969-coder.github.io/HelioRun/?stage=7)
+[![极光鲸湾里，战机沿着鲸跃的方向接近浪带](docs/gallery/aurora.webp)](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=7)
 
-- **抢时间**　[流沙古国](https://f16599969-coder.github.io/HelioRun/?stage=8)的日影一直在身后。每穿过一条顺风带就能抢回 2.5 秒。是走直线，还是绕一下补推进能量，要看下一道风带的位置。
-- **打追击**　[紫晶月谷](https://f16599969-coder.github.io/HelioRun/?stage=10)的裂星蝎断钳后会逃跑。按住 Shift 追上去，接下来 2.85 秒主炮增伤 35%。留好大招，等心甲暴露再出手。
-- **改变下一阶段**　[云上日庭](https://f16599969-coder.github.io/HelioRun/?stage=12)的凤凰结茧时，继续射击能压低当前血量，转向抢羽则能让它重生时每枚少回 60 点生命。
-- **保护队友**　[赤道星轨](https://f16599969-coder.github.io/HelioRun/?ship=8&stage=14)要先拦截靠近舰尾的猎隼，再交替爬升、俯冲躲过电弧。驾驶流萤时，可以同时攻击两架已锁定的敌机。
+- **抢时间**　[流沙古国](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=8)的日影一直在身后。每穿过一条顺风带就能抢回 2.5 秒。是走直线，还是绕一下补推进能量，要看下一道风带的位置。
+- **打追击**　[紫晶月谷](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=10)的裂星蝎断钳后会逃跑。按住 Shift 追上去，接下来 2.85 秒主炮增伤 35%。留好大招，等心甲暴露再出手。
+- **改变下一阶段**　[云上日庭](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=12)的凤凰结茧时，继续射击能压低当前血量，转向抢羽则能让它重生时每枚少回 60 点生命。
+- **保护队友**　[赤道星轨](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=8&stage=14)要先拦截靠近舰尾的猎隼，再交替爬升、俯冲躲过电弧。驾驶流萤时，可以同时攻击两架已锁定的敌机。
 
 每关有一颗通关星和两个额外目标。**额外目标可以分次完成**，但每次都要过关才会记录。比如第一次飞鲸湾先救出三头鲸，下一次再尝试救齐五头，最后一趟专练乘浪。
 
 <details>
-<summary>查看十五关的玩法和全部额外星章条件</summary>
+<summary>查看二十四关的玩法和全部额外星章条件</summary>
 
 | 关卡 | 关键动作 | 两个额外目标 |
 | --- | --- | --- |
@@ -62,16 +80,25 @@
 | 13 月汐森海 | 伴飞光鳐，达到 36% 共鸣后穿环 | 共鸣达到 70% · 合鸣 4 次 |
 | 14 赤道星轨 | 保护星舰，交替升降躲电弧 | 击落 12 架猎隼 · 避开全部 5 道电弧 |
 | 15 无相天门 | 破罗睺双掌，夺印破锁，再射落黑日 | 夺 3 枚金印 · 冲刺反击 6 次 |
+| 16 风帆群岛 | 截击炮艇，穿过 5 对风帆。青帆补给，金帆加分 | 扬帆 8 次 · 借高空风 4 次 |
+| 17 夜海花庭 | 蓄音，花开时松开发出震波，唤醒 4 朵 | 唤醒 7 朵 · 完美和弦 4 次 |
+| 18 赤潮船冢 | 诱鲨撞船、断双鳍，按住加速追上它，射穿喉核 | 反击 4 次 · 6 秒内截停 |
+| 19 双镜雪界 | 对准金锁，镜像协助破甲，击破 5 对冰锁 | 击破 8 对 · 全程无伤 |
+| 20 天衡星阙 | 破双爪、碎星链、夺日芒，反射神罚打落星冕 | 夺取 3 束日芒 · 反击 12 次 |
+| 21 绮云天池 | 靠近云舟自动牵引，修好 5 面云帆 | 修好 8 面云帆 · 击落 16 架空盗 |
+| 22 雷霆铸城 | 击碎导雷器，避开俯冲，瞄准胸前的雷心 | 反击 5 次 · 躲过 3 次俯冲 |
+| 23 珊瑚沉都 | 靠近声贝蓄音，金弧闭合时松手 | 唤醒 8 座珊瑚 · 完成 4 次共振 |
+| 24 万象归墟 | 破双面甲、断四臂、碎三枚日印，反击后打穿日心 | 反击 12 次 · 至多受击 2 次 |
 
 </details>
 
-## 十一架战机怎么选
+## 十六架战机怎么选
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=1"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/peregrine.webp" alt="游隼" title="游隼"><br><strong>游隼</strong></a></td>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/taiyi.webp" alt="太一" title="太一"><br><strong>太一</strong></a></td>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/wuji.webp" alt="无极" title="无极"><br><strong>无极</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=1"><img width="100%" src="docs/gallery/peregrine.webp" alt="游隼" title="游隼"><br><strong>游隼</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=10"><img width="100%" src="docs/gallery/taiyi.webp" alt="太一" title="太一"><br><strong>太一</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=11"><img width="100%" src="docs/gallery/wuji.webp" alt="无极" title="无极"><br><strong>无极</strong></a></td>
 </tr>
 </table>
 
@@ -93,39 +120,89 @@
 | 9 | 归墟 · Nadir | 双轨裂空 | 引力坍缩 |
 | 0 | 太一 · Taiyi | 天矛连射 | 九曜星裁 |
 | − | 无极 · Wuji | 引力双弦 | 无界星陨 |
+| 点选或 ← → | 岚鲸 · Manta | 潮汐双炮 | 万仞潮生 |
+| 点选或 ← → | 绯刃 · Carmine | 脉冲飞镰 | 绯影断空 |
+| 点选或 ← → | 星罗 · Orrery | 星枢重束 | 天轨合相 |
+| 点选或 ← → | 霆梭 · Kestrel | 双轨电弧 | 雷狱齐鸣 |
+| 点选或 ← → | 曜莲 · Padma | 飞花刃 | 莲开万相 |
 
 在「飞船机库」里可以拖动机身、看局部特写、预览 MAX 姿态。选机时也可以按左右方向键。
 
 </details>
 
+### 新机的第二技能与战利品
+
+[![从左至右为岚鲸、绯刃、星罗，分别使用风帆群岛、赤潮船冢、天衡星阙的光照](docs/gallery/ships-v12.webp)](docs/flight-16-20.md#选一架适合自己的战机)
+
+**岚鲸**的潮汐护幕持续 3.1 秒，格挡成功后回满推进并补给 7 发强化弹。**绯刃**能召出两架持续 4.5 秒的分身，适合在首领露出弱点时齐射。**星罗**可以把 35% 推进换成 38% 大招能量和 7 发强化弹，等第一轮大招放完再用。
+
+**霆梭**按 E 立刻装填 6 发强化弹，4 秒内射速提高 30%。**曜莲**按 E 展开 2.5 秒护盾，挡下一击后获得 18% 大招能量，接下来 4 秒每发主炮多造成 1 点伤害。
+
+在主菜单或机库打开「战利品」，可以点未收集的部件前往对应首领。首件自动装配，再点另一件就能同时携带两件。两槽装满后，先点新部件，再点想替换的槽位。16 架战机共用这套装配。累计击败对应首领 1、2、4、7、10 次，依次升至 Lv.1～5。之前的通关记录也会计入，每场只发一次。
+
+**绯月蝶魄** 满级可让主动技能和侧闪冷却缩短 10%。大招收尾装填 8 发强化弹，接下来 5 秒主炮增伤 22%。搭配烛照日珀，主炮的部件增伤最高 26%。
+
+![同时装备两件满级部件](docs/gallery/relic-pair.webp)
+
 ## 首领挑战
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=7&amp;stage=12"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/phoenix.webp" alt="12 · 烬羽凰" title="12 · 烬羽凰"><br><strong>12 · 烬羽凰</strong></a></td>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=10&amp;stage=15"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/rahu.webp" alt="15 · 罗睺" title="15 · 罗睺"><br><strong>15 · 罗睺</strong></a></td>
-<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?ship=11&amp;stage=16"><img width="100%" src="https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/empress.webp" alt="SP · 蚀星蝶皇" title="SP · 蚀星蝶皇"><br><strong>SP · 蚀星蝶皇</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=7&amp;stage=12"><img width="100%" src="docs/gallery/phoenix.webp" alt="12 · 烬羽凰" title="12 · 烬羽凰"><br><strong>12 · 烬羽凰</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=10&amp;stage=15"><img width="100%" src="docs/gallery/rahu.webp" alt="15 · 罗睺" title="15 · 罗睺"><br><strong>15 · 罗睺</strong></a></td>
+<td width="33%" align="center"><a href="https://f16599969-coder.github.io/HelioRun/?v=14.1.1&amp;ship=11&amp;special=1"><img width="100%" src="docs/gallery/empress.webp" alt="SP · 蚀星蝶皇" title="SP · 蚀星蝶皇"><br><strong>SP · 蚀星蝶皇</strong></a></td>
 </tr>
 </table>
 
 点选上方首领进入预览。想练走位就去云庭截羽，想练弱点瞄准就去天门破印，想练连续反击就直入蝶渊。
 
+### 星砂商城与蚀日白虎
+
+打开主菜单右上角的 **商城**。新档有 180 星砂，随附彗尾弹链、折时晶核和长风引擎。点「装配」就能带上最多 **三种不同的补给**。起飞时每种扣一件，取消倒计时、自由飞行和阶段重试都不会多扣。
+
+每次击破首领都能获得星砂和补给。点「首领掉落」查看当前奖励，再点卡片就能直达对应的选关界面。前三格都满了，点顶部已装配的名称可腾出一格。
+
+第 20 关默认普通。切到 [非常困难](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&stage=20&difficulty=extreme) 后，白虎会换上墨金虎纹，生命升至 5,120。看见「双重天罚」先横移让过中线，随即回到两道光柱之间。
+
+| 关卡 | 首次通关 | 再次通关 |
+| --- | --- | --- |
+| 20 · 普通 | 180 星砂、星核回响 | 与首通相同 |
+| 20 · 非常困难 | 1,000 星砂、3 件补给、永久星轨「虎魄鎏金」 | 600 星砂、3 件补给 |
+| 22 · 霆狩隼 | 800 星砂、3 件补给、霆狩雷翎 | 320 星砂、3 件补给、部件升级进度 |
+| 24 · 太初烛照 | 3,000 星砂、8 种补给各一件、烛照日珀 | 880 星砂、8 种补给各一件、部件升级进度 |
+| [SP 01 · 永夜蝶渊](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&special=1) | 2,000 星砂、4 件补给、永久星轨「永夜蝶梦」 | 1,200 星砂、4 件补给 |
+| [SP 01 · 永恒梦魇](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1&difficulty=nightmare) | 全程 11,720 星砂、30 件补给、8 件僚机组件和永久星轨「永劫蝶冕」 | 全程 4,920 星砂、14 件补给 |
+
+梦魇每阶段的奖励立即入账。即使在第四阶段落败，前三段的组件、星砂和补给也会留下。旧档已有梦魇通关记录的玩家直接拥有全套。
+
+**[预览无极与护航僚机「曜翎」](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&escort=1)**。主菜单和选关页右上角都能打开[装备](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&equipment=1)。也可以在「战利品 → 梦魇僚机」里点「装备管理」。单件点「装备」，同槽点「替换」。装上任意一件，曜翎就会在右侧伴飞。主炮命中后，僚机会向同一目标补射。单件协击为基础伤害的 5%，装齐终章五件套提升到 10%。进入「僚机特写」可以拖动旋转、试射，预览不消耗补给。
+
+[![无极与曜翎双机编队](docs/gallery/wuji-regalia.webp)](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&escort=1)
+
+星砂通过游玩获得。星轨只改变飞行特效。库存、首通记录与装配保存在当前浏览器。[查看补给和四阶段打法](docs/flight-16-20.md#非常困难--蚀日白虎)
+
 ### 特殊关 · 永夜蝶渊
 
-[![实机画面，驾驶无极迎战第四形态的蚀星蝶皇](https://cdn.jsdelivr.net/gh/f16599969-coder/HelioRun@94409a957ebbd0c21f3bf1834d04122c66579a48/docs/gallery/sp01.webp)](https://f16599969-coder.github.io/HelioRun/?ship=11&stage=16)
+[![无极迎战蚀星蝶皇的早期版本画面](docs/gallery/sp01.webp)](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1)
 
 **蚀星蝶皇有 6,000 点生命、四个形态和 45 招。** 每次挑战都会打乱招式顺序。四个形态按钮用于预览，每次正式挑战都从月蛹开始。
+
+**永恒梦魇** 独立记录战绩。梦魇蝶皇有 8,400 点生命、49 招，最后的星幕要击碎三层。第三阶段追踪金冠真身，进入青色安全区后末拍反击，能短暂驱散幻影。第四阶段每闪避一次削掉一层星幕，反击削掉两层。逼近弹幕边缘后安全穿过，累计三次「擦翼」可补回 12 发强化弹和 21% 大招能量。
+
+[![无极在第四形态的六道梦隙中寻找青色安全区](docs/gallery/night-blades.webp)](https://f16599969-coder.github.io/HelioRun/?v=14.1.1&ship=11&special=1&difficulty=nightmare)
 
 | 形态 | 要看哪里 | 什么时候出手 |
 | --- | --- | --- |
 | Ⅰ 月蛹 | 青色安全区与外圈金色刻度 | 先移动，等提示音响、圆环转金再轻点 Shift |
 | Ⅱ 血翅 | 左右翼瞳 | 击破一侧，趁另一侧短暂暴露时追击 |
-| Ⅲ 镜身 | 三道身影里的金冠 | 锁定真身，用精准反击驱散幻影 |
-| Ⅳ 永夜 | 星幕和连续预警 | 连闪两次或反击一次破幕，残血时提防四连击 |
+| Ⅲ 金冠 | 三道身影里的金冠 | 提前飞进青区，末拍反击让真身显形 |
+| Ⅳ 永夜 | 星幕和连续预警 | 闪避削一层，精准反击削两层。破幕后集火月心 |
 
-从第二形态起会自动进入极速。反击仍需单独点按。开无极时，抓住破绽按 **E**，把蝶皇拖入持续 **5.2 秒**的奇点囚笼，再按 **Q**。赶在坍缩前命中的星陨可以获得 25% 基础伤害加成。囚笼里的蝶皇依然会还手。
+从第二形态起会自动进入极速。反击仍需单独点按。开无极时，抓住破绽按 **E**，把蝶皇拖入持续 **5.2 秒**的奇点囚笼，再按 **Q**。赶在坍缩前命中的星陨可以获得 25% 基础伤害加成。领域存在的 5.2 秒内无极全程无敌，敌方攻击不会消耗护幕。
 
 特殊关单独记录最高分和三颗星，分别奖励通关、完成 12 次精准反击、全程无伤且不重试。阶段重试可以继续争取前两颗星。
+
+前六关各有独立配乐。到达「苍穹星海」和「日冕天穹」时，可以听见同一主题从巡航转入战斗。[配乐来源及制作记录](音效采样与混音.md)
 
 ## 操作与存档
 
@@ -134,10 +211,10 @@
 | 转向与升降 | WASD、方向键或拖动鼠标，空格上升 | 左侧摇杆 |
 | 开火、执行关卡动作 | 鼠标左键、J 或 K，按住弱点精瞄 | 右侧动作键，或直接按住弱点 |
 | 加速 / 追击 / 特殊关反击 | 按住 Shift 加速，反击时轻点 | 按住「加速」或「追击」，轻点「反击」 |
-| 大招 / 无极专属技能 | Q / E | 技能图标 / 黑洞图标 |
+| 大招 / 机体技能 | Q / E | 右下方 Q / E 按钮 |
 | 暂停、静音、全屏、隐藏仪表 | Esc 或 P、M、F、H | 右上角按钮，全屏取决于浏览器支持 |
 
-手机和电脑使用同一套模型和贴图。可选自动、1080p、1440p 或 4K。游戏按站点在本机浏览器保存星章、最高分和偏好，不同设备、在线版与离线版之间不会自动同步。
+手机和电脑使用同一套模型和贴图。可选自动、1080p、1440p 或 4K。游戏按站点在本机浏览器保存星章、部件、装配、最高分和偏好，不同设备、在线版与离线版之间不会自动同步。
 
 ## 下一步想做什么
 
@@ -152,23 +229,26 @@
 
 ## 离线游玩与本地构建
 
-[离线包](https://github.com/f16599969-coder/HelioRun/releases/download/v11.2.0/HelioRun-v11.2.0-offline.zip) 完整解压后，用支持 WebGL 2 的浏览器打开 `逐日.html` 即可游玩。建议开启硬件加速。
+[下载 v14.1.1 离线包](https://github.com/f16599969-coder/HelioRun/releases/download/v14.1.1/HelioRun-v14.1.1-offline.zip)，完整解压后，用开启硬件加速、支持 WebGL 2 的浏览器打开 `逐日.html`。电脑和手机也可[直接在线玩](https://f16599969-coder.github.io/HelioRun/?v=14.1.1)。新版在网络较慢时会先显示备用贴图，原图载入后自动换回。
 
-从源码构建需要 Node.js 和 npm。在仓库根目录运行以下命令，最后一条需要 Python 3。
+**公开参考源码 · [v11.2.0](https://github.com/f16599969-coder/HelioRun/tree/v11.2.0)**　以下命令用于构建这个版本，共 15 关、11 架战机。请使用 Node.js、npm 和 Python 3，在工程根目录运行。
 
 ```sh
 npm ci
+npm test
 npm run static
 npm run web
 python -m http.server 8080 --directory 双端网页
 ```
 
-打开[本地首页](http://localhost:8080/)。`npm run web` 生成独立的 `逐日.html` 和静态网站目录 `双端网页/`。游戏用 Three.js 渲染。代码在 `src/`，素材在 `assets/`，可独立查看的战机模型在仓库根目录。
+打开[本地首页](http://localhost:8080/)。`npm run web` 生成单文件版 `逐日.html` 和静态站点 `双端网页/`。
 
-## 使用许可
+## 源码与商业授权
+
+需要 24 关版的完整工程，想把游戏接入自己的平台，或定制一架战机、一场首领战，都可以[向作者发起咨询](https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md)。说明感兴趣的内容、使用场景和发布平台即可。具体交付范围和费用由双方商议。
+
+GitHub Issue 公开可见，请勿填写邮箱、电话、报价、合同或未公开的项目资料。
 
 **仅限非商业使用。商用请先[联系作者](https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md)并取得书面授权。** 详见[非商业使用许可](LICENSE)。
-
-Non-commercial use only. Commercial use requires prior written permission from [the author](https://github.com/f16599969-coder/HelioRun/issues/new?template=commercial.md).
 
 第三方作品沿用各自的许可。请查阅[美术与参考](美术与参考.md)、[音效采样与混音](音效采样与混音.md)和 [Three.js 许可](docs/THREE-LICENSE.txt)。
